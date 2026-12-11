@@ -1,0 +1,15 @@
+{
+  "name": "damesys-plugins",
+  "description": "Les plugins Claude Code de Samir MAMA.",
+  "owner": {
+    "name": "Samir MAMA",
+    "url": "https://github.com/damesys"
+  },
+  "plugins": [
+    {
+      "name": "clean-code",
+      "source": "./",
+      "description": "Les règles universelles du clean code, appliquées automatiquement par Claude et ses agents."
+    }
+  ]
+}

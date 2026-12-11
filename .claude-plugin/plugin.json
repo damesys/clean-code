@@ -1,0 +1,22 @@
+{
+  "name": "clean-code",
+  "displayName": "Clean Code — les règles universelles",
+  "description": "Les règles universelles du clean code (Samir MAMA) appliquées automatiquement quand Claude écrit, modifie ou relit du code, dans tous les langages. Inclut la commande /clean-code:revue-clean-code et l'agent controleur-clean-code.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Samir MAMA",
+    "url": "https://github.com/damesys"
+  },
+  "homepage": "https://github.com/damesys/clean-code",
+  "repository": "https://github.com/damesys/clean-code",
+  "license": "MIT",
+  "keywords": [
+    "clean-code",
+    "refactoring",
+    "code-review",
+    "solid",
+    "tests",
+    "francais"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
